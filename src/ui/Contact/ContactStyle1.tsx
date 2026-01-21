@@ -2,6 +2,7 @@ import React from "react";
 import parser from "html-react-parser";
 import "react-toastify/dist/ReactToastify.css";
 import ContactForm from "./ContactForm";
+import Image from "next/image";
 
 interface ContactFeature {
 	icon: string;
@@ -44,13 +45,7 @@ const ContactStyle1: React.FC<ContactStyle1Props> = ({ data }) => {
 									data-aos-duration="800"
 								>
 									<span className="cs_iconbox_icon">
-										<img
-											src={item.icon}
-											width={50}
-											height={50}
-											alt={`${item.title} icon`}
-											loading="lazy"
-										/>
+										<Image src={item.icon} alt="Image" width={40} height={40} />
 									</span>
 									<div className="cs_iconbox_info">
 										<h3 className="cs_fs_29 cs_normal cs_mb_17">

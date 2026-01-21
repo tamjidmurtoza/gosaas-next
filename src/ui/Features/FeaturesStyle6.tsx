@@ -1,6 +1,7 @@
 import { Icon } from "@iconify/react/dist/iconify.js";
 import parser from "html-react-parser";
 import Link from "next/link";
+import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -51,7 +52,7 @@ const FeaturesStyle6: React.FC<FeaturesStyle6Props> = ({ data }) => {
 							className="cs_iconbox cs_style_1 cs_center_column text-center"
 						>
 							<span className="cs_iconbox_icon cs_center cs_radius_15 cs_mb_27">
-								<img src={item.icon} alt={`${item.title} icon`} />
+								<Image src={item.icon} alt="Image" width={40} height={40} />
 							</span>
 							<div className="cs_iconbox_info">
 								<h3 className="cs_fs_29 cs_white_color cs_mb_19 fw-medium">

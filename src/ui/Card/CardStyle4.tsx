@@ -1,5 +1,6 @@
 import React from "react";
 import parser from "html-react-parser";
+import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -66,21 +67,12 @@ const CardStyle4: React.FC<CardStyle4Props> = ({ data, styleVariant }) => {
 								data-aos="fade-right"
 								data-aos-duration="800"
 							>
-								<img
-									src={imgUrl}
-									alt="Feature"
-									className="cs_main_img"
-									loading="lazy"
-								/>
+								<Image src={imgUrl} alt="Feature" width={600} height={400} className="cs_main_img" />
 								<div className="cs_active_users_badge position-absolute">
-									<img src={badge1} alt="Active users badge" loading="lazy" />
+									<Image src={badge1} alt="Active users badge" width={80} height={80} />
 								</div>
 								<div className="cs_search_badge position-absolute">
-									<img
-										src={badge2}
-										alt="Search activity badge"
-										loading="lazy"
-									/>
+									<Image src={badge2} alt="Search activity badge" width={80} height={80} />
 								</div>
 							</div>
 						</div>

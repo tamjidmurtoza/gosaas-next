@@ -1,6 +1,7 @@
 import Link from "next/link";
 import BlogSidebarStyle1 from "./BlogSidebarStyle1";
 import { FC } from "react";
+import Image from "next/image";
 
 interface BlogPost {
 	id: number;
@@ -50,7 +51,7 @@ const BlogStyle2: FC<BlogStyle2Props> = ({ data }) => {
 									aria-label={`Read ${item.title}`}
 									className="cs_post_thumbnail cs_radius_10"
 								>
-									<img src={item.imgUrl} alt={item.title} loading="lazy" />
+									<Image src={item.imgUrl} alt="Image" width={800} height={600} />
 								</Link>
 								<div className="cs_post_content">
 									<div className="cs_post_meta_wrapper cs_mb_8">

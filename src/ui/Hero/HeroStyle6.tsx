@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import VideoModal from "../VideoModal";
+import Image from "next/image";
 
 interface HeroStyle6Props {
 	data: {
@@ -54,7 +55,7 @@ const HeroStyle6: React.FC<HeroStyle6Props> = ({ data }) => {
 							{/* Thumbnail */}
 							<div className="col-xl-5 order-xl-2">
 								<div className="cs_hero_thumbnail">
-									<img src={imgUrl} alt="Hero" />
+									<Image src={imgUrl} alt="Hero" width={600} height={400} />
 									<div className="cs_height_40 cs_height_lg_40" />
 									<div className="cs_horizontal_slider_wrapper cs_type_1">
 										<div className="cs_slider_in">
@@ -62,7 +63,7 @@ const HeroStyle6: React.FC<HeroStyle6Props> = ({ data }) => {
 												<div className="cs_brands_list" key={i}>
 													{brands?.map((brand, idx) => (
 														<div className="cs_center" key={idx}>
-															<img src={brand} alt={`Brand ${idx + 1}`} />
+															<Image src={brand} alt="Image" width={800} height={600} />
 														</div>
 													))}
 												</div>
@@ -83,16 +84,8 @@ const HeroStyle6: React.FC<HeroStyle6Props> = ({ data }) => {
 										{titleStart}{" "}
 										<span className="position-relative">
 											{highlightedText}
-											<img
-												src="/img/vector.svg"
-												alt="Vector"
-												className="cs_line_1 position-absolute"
-											/>
-											<img
-												src="/img/vector-2.svg"
-												alt="Vector"
-												className="cs_line_2 position-absolute"
-											/>
+											<Image src="/img/vector.svg" alt="Vector" width={200} height={200} className="cs_line_1 position-absolute" />
+											<Image src="/img/vector-2.svg" alt="Vector" width={200} height={200} className="cs_line_2 position-absolute" />
 										</span>{" "}
 										{titleEnd}
 									</h1>

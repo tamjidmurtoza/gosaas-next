@@ -1,9 +1,11 @@
-'use client';
+"use client";
 
-import LayoutStyle7 from '@/ui/Layout/LayoutStyle7';
-import BlogDetailsPage from '@/pages/BlogDetailsPage';
+import { useParams } from "next/navigation";
+import LayoutStyle7 from "@/ui/Layout/LayoutStyle7";
+import BlogDetailsPage from "@/pages/BlogDetailsPage";
 
-export default function BlogDetailsPageRoute({ params }: { params: { slug: string } }) {
+export default function BlogDetailsPageRoute() {
+  const params = useParams();
   return (
     <LayoutStyle7>
       <BlogDetailsPage />

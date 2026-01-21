@@ -1,5 +1,6 @@
 import { Icon } from "@iconify/react";
 import Link from "next/link";
+import Image from "next/image";
 
 interface LinkItem {
   title: string;
@@ -61,7 +62,7 @@ const FooterStyle3: React.FC<FooterStyle3Props> = ({ data }) => {
                   data-aos="fade-up"
                   data-aos-duration="800"
                 >
-                  <img src={logo} alt="Logo" width="120" height="auto" />
+                  <Image src={logo} alt="Logo" width={40} height={40} />
                 </div>
                 <p className="cs_mb_27">{desc}</p>
                 <div className="d-flex flex-column">
@@ -75,12 +76,7 @@ const FooterStyle3: React.FC<FooterStyle3Props> = ({ data }) => {
                       }`}
                     >
                       <span className="cs_support_icon cs_center cs_radius_100">
-                        <img
-                          src={method.icon}
-                          alt={`${method.type} icon`}
-                          width="20"
-                          height="20"
-                        />
+                        <Image src={method.icon} alt="Image" width={40} height={40} />
                       </span>
                       <span className="cs_support_text">{method.text}</span>
                     </a>
@@ -202,12 +198,7 @@ const FooterStyle3: React.FC<FooterStyle3Props> = ({ data }) => {
       <div className="cs_ellipse_3 position-absolute" />
       <div className="cs_ellipse_4 position-absolute" />
       <div className="cs_vector_1 position-absolute">
-        <img
-          src="/img/vector_4.svg"
-          alt="Decorative vector shape"
-          width="100%"
-          height="auto"
-        />
+        <Image src="/img/vector_4.svg" alt="Decorative vector shape" width={200} height={200} />
       </div>
     </footer>
   );

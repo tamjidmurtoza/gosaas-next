@@ -1,4 +1,5 @@
 import parser from "html-react-parser";
+import Image from "next/image";
 
 interface Service {
 	icon: string;
@@ -30,10 +31,10 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 								data-aos="fade-right"
 								data-aos-duration="800"
 							>
-								<img src={imgUrl} alt="Feature image" />
+								<Image src={imgUrl} alt="Feature image" width={600} height={400} />
 								<div className="cs_blob_1 position-absolute" />
 								<div className="cs_feature_shape_3 position-absolute">
-									<img src="/img/hero_shape_1.svg" alt="Shape image" />
+									<Image src="/img/hero_shape_1.svg" alt="Shape image" width={200} height={200} />
 								</div>
 								<div className="cs_text_check_wrap position-absolute">
 									<div className="cs_iconbox cs_style_3 cs_purple_bg cs_radius_15">
@@ -63,7 +64,7 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 										</h3>
 									</div>
 									<span className="cs_arrow">
-										<img src="/img/icons/arrow-right.svg" alt="Arrow" />
+										<Image src="/img/icons/arrow-right.svg" alt="Arrow" width={40} height={40} />
 									</span>
 								</div>
 								<div className="cs_aiassistant_wrap position-absolute">
@@ -94,7 +95,7 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 										</h3>
 									</div>
 									<span className="cs_arrow cs_rotate_180">
-										<img src="/img/icons/arrow-right.svg" alt="Arrow" />
+										<Image src="/img/icons/arrow-right.svg" alt="Arrow" width={40} height={40} />
 									</span>
 								</div>
 							</div>
@@ -120,7 +121,9 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 											key={index}
 										>
 											<span className="cs_iconbox_icon cs_center cs_radius_100">
-												<img src={item.icon} />
+												{item.icon && (
+													<Image src={item.icon} alt="Image" width={40} height={40} />
+												)}
 											</span>
 											<div className="cs_iconbox_info">
 												<h3 className="cs_fs_21 cs_mb_6 fw-semibold">

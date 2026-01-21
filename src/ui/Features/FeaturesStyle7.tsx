@@ -1,4 +1,5 @@
 import parser from "html-react-parser";
+import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -47,7 +48,7 @@ const FeaturesStyle7: React.FC<FeaturesStyle7Props> = ({ data }) => {
 						<div className={`col-lg-4 wow ${item.animation}`} key={index}>
 							<div className="cs_card cs_style_2 cs_radius_15">
 								<div className="cs_card_thumbnail cs_radius_10 cs_mb_31">
-									<img src={item.img} alt={item.title} />
+									<Image src={item.img} alt="Image" width={800} height={600} />
 								</div>
 								<div className="cs_card_info">
 									<h3 className="cs_fs_21 cs_white_color cs_mb_14">

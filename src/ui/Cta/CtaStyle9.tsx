@@ -1,4 +1,5 @@
 import { Icon } from "@iconify/react/dist/iconify.js";
+import Image from "next/image";
 
 interface CtaStyle9Props {
 	data: {
@@ -16,12 +17,7 @@ const CtaStyle9 = ({ data }: CtaStyle9Props) => {
 			<div className="container">
 				<div className="cs_support_content_wrapper">
 					<div className="cs_support_text">
-						<img
-							src={imgUrl}
-							alt="Group images"
-							className="aos zoomIn"
-							data-aos="zoom-in"
-						/>
+						<Image src={imgUrl} alt="Group images" width={800} height={600} className="aos zoomIn" />
 						<h3 className="cs_fs_29 fw-medium mb-0">{title}</h3>
 					</div>
 					<button

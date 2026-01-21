@@ -1,5 +1,6 @@
 import { Icon } from "@iconify/react/dist/iconify.js";
 import parser from "html-react-parser";
+import Image from "next/image";
 
 interface Member {
 	name: string;
@@ -45,7 +46,7 @@ const TeamStyle1: React.FC<TeamStyle1Props> = ({ data }) => {
 						>
 							<div className="cs_card cs_style_3">
 								<div className="cs_card_thumbnail cs_radius_10 cs_mb_29 position-relative">
-									<img src={member.imgUrl} alt={member.name} />
+									<Image src={member.imgUrl} alt="Image" width={100} height={100} />
 									<div className="cs_social_links cs_style_1 cs_white_color">
 										{/* যদি প্রতিটি member.socials আসে তাহলে সেটা ডাইনামিকভাবে render করা যাবে */}
 										{member.socials?.map((social, i) => (

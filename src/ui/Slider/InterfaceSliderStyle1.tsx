@@ -6,6 +6,7 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
+import Image from "next/image";
 
 interface InterfaceImage {
 	imgUrl: string;
@@ -83,11 +84,7 @@ const InterfaceSliderStyle1: FC<InterfaceSliderStyle1Props> = ({
 				{interfaceImages?.map((item, index) => (
 					<SwiperSlide key={index}>
 						<div className="cs_card cs_style_4 cs_white_bg cs_radius_15">
-							<img
-								src={item.imgUrl}
-								alt={`Interface preview ${index + 1}`}
-								loading="lazy"
-							/>
+							<Image src={item.imgUrl} alt="Image" width={800} height={600} />
 						</div>
 					</SwiperSlide>
 				))}

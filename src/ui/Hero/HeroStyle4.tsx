@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import VideoModal from "../VideoModal";
+import Image from "next/image";
 
 interface HeroStyle4Props {
 	data: {
@@ -45,10 +46,10 @@ const HeroStyle4: React.FC<HeroStyle4Props> = ({ data }) => {
 									data-aos-duration="800"
 								>
 									<div className="cs_hero_shape_vector position-absolute">
-										<img src="/img/hero_shape_1.svg" alt="Vector Shape" />
+										<Image src="/img/hero_shape_1.svg" alt="Vector Shape" width={200} height={200} />
 									</div>
 
-									<img src={imgUrl} alt="Hero Image" />
+									<Image src={imgUrl} alt="Hero Image" width={600} height={400} />
 								</div>
 							</div>
 							<div className="col-lg-6 order-lg-1">
@@ -82,7 +83,7 @@ const HeroStyle4: React.FC<HeroStyle4Props> = ({ data }) => {
 											<span className="cs_player_text">{videoBtnText}</span>
 										</span>
 										<div className="cs_hero_shape_1 position-absolute">
-											<img src="/img/arrow_shape_1.svg" alt="Arrow Shape" />
+											<Image src="/img/arrow_shape_1.svg" alt="Arrow Shape" width={200} height={200} />
 										</div>
 									</div>
 								</div>

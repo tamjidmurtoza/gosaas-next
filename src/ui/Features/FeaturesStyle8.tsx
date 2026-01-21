@@ -1,4 +1,5 @@
 import PageHeadingStyle1 from "../PageHeading/PageHeadingStyle1";
+import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -30,7 +31,7 @@ const FeaturesStyle8: React.FC<FeaturesStyle8Props> = ({ data }) => {
 								<span
 									className={`cs_iconbox_icon cs_center ${item.iconBg} cs_radius_100 cs_mb_25`}
 								>
-									<img src={item.icon} alt={`${item.title} icon`} />
+									<Image src={item.icon} alt="Image" width={40} height={40} />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_fs_21 cs_normal cs_mb_13">{item.title}</h3>

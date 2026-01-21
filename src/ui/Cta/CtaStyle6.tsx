@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 interface StoreLink {
 	url: string;
@@ -29,9 +30,9 @@ const CtaStyle6 = ({ data }: CtaStyle6Props) => {
 						data-aos="fade-up"
 						data-aos-duration="800"
 					>
-						<img src={imgUrl} alt="Cta image" />
+						<Image src={imgUrl} alt="Cta image" width={800} height={600} />
 						<span className="cs_quote_text_img position-absolute">
-							<img src={quoteImg} alt="Quote text image" />
+							<Image src={quoteImg} alt="Quote text image" width={800} height={600} />
 						</span>
 					</div>
 
@@ -89,7 +90,7 @@ const CtaStyle6 = ({ data }: CtaStyle6Props) => {
 								data-aos-duration="800"
 							>
 								<span className="cs_btn_icon">
-									<img src="/img/icons/playstore.svg" alt="Play store icon" />
+									<Image src="/img/icons/playstore.svg" alt="Play store icon" width={40} height={40} />
 								</span>
 								<div className="cs_btn_text_erapper">
 									<p className="cs_fs_14 cs_semibold cs_mb_3">
