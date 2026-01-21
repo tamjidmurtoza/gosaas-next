@@ -1,0 +1,5 @@
+const nextConfig = require("./next.config.js");
+
+module.exports = {
+  extends: ["next/core-web-vitals"],
+};
