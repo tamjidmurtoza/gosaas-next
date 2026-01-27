@@ -27,6 +27,6 @@ export * from "@/pages/TaskManagementPage";
 
 // Utils Exports
 export { default as BackToTop } from "@/utils/BackToTop";
-export { default as Preloader } from "@/utils/Preloader";
+
 export { useAosInit } from "@/utils/hooks/useAosInit";
 export { useScrollToTopOnLoad } from "@/utils/hooks/useScrollToTopOnLoad";
