@@ -4,7 +4,6 @@ import type { Swiper as SwiperType } from "swiper";
 import { Rating } from "react-simple-star-rating";
 import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
-import Image from "next/image";
 
 interface TestimonialItem {
 	avaterImgUrl: string;
@@ -75,7 +74,7 @@ const TestimonialSliderStyle1: FC<TestimonialSliderStyle1Props> = ({
 							<div className="cs_testimonial cs_style_1 cs_radius_15 position-relative">
 								<div className="cs_avatar cs_style_1 cs_mb_41">
 									<span className="cs_avatar_icon cs_center cs_radius_100">
-										<Image src={item.avaterImgUrl} alt="Image" width={100} height={100} />
+										<img src={item.avaterImgUrl} alt="Image" />
 									</span>
 									<div className="cs_avatar_info">
 										<h3 className="cs_fs_21 fw-normal">{item.avaterName}</h3>

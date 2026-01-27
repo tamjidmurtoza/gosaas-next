@@ -1,6 +1,5 @@
 import React from "react";
 import parser from "html-react-parser";
-import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -49,9 +48,9 @@ const CardStyle3: React.FC<CardStyle3Props> = ({ data }) => {
 								data-aos-duration={animationOptions.duration || 800}
 								data-aos-delay={animationOptions.delay || 0}
 							>
-								<Image src={imgUrl} alt="Feature image" width={600} height={400} className="cs_main_image" />
+								<img src={imgUrl} alt="Feature image" className="cs_main_image" />
 								<div className="cs_illustration position-absolute">
-									<Image src={illustrationImage} alt="Analytics chart" width={800} height={600} />
+									<img src={illustrationImage} alt="Analytics chart" />
 								</div>
 							</div>
 						</div>
@@ -84,7 +83,7 @@ const CardStyle3: React.FC<CardStyle3Props> = ({ data }) => {
 											>
 												<div className="cs_iconbox">
 													<span className="cs_iconbox_icon cs_accent_color cs_mb_24 d-inline-block">
-														<Image src={item.icon} alt="Image" width={40} height={40} />
+														<img src={item.icon} alt="Image" />
 													</span>
 													<h3 className="cs_fs_21 cs_white_color cs_mb_15">
 														{item.title}

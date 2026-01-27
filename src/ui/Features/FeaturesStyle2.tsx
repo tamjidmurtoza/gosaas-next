@@ -1,4 +1,3 @@
-import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -30,13 +29,13 @@ const FeaturesStyle2 = ({ data }: FeaturesStyle2Props) => {
 							data-aos="fade-right"
 							data-aos-duration="800"
 						>
-							<Image src={imgUrl} alt="Man image" width={800} height={600} className="cs_img_fit" />
+							<img src={imgUrl} alt="Man image" className="cs_img_fit" />
 							<div className="cs_thumbnail_before cs_radius_100 position-absolute" />
 							<div className="cs_illustration_1 cs_radius_20 position-absolute">
-								<Image src="/img/Illustration_5.png" alt="Analytics chart image" width={800} height={600} className="cs_img_fit" />
+								<img src="/img/Illustration_5.png" alt="Analytics chart image" className="cs_img_fit" />
 							</div>
 							<div className="cs_illustration_2 cs_radius_20 position-absolute">
-								<Image src="/img/Illustration_6.png" alt="User info image" width={800} height={600} className="cs_img_fit" />
+								<img src="/img/Illustration_6.png" alt="User info image" className="cs_img_fit" />
 							</div>
 						</div>
 						</div>
@@ -60,7 +59,7 @@ const FeaturesStyle2 = ({ data }: FeaturesStyle2Props) => {
 										key={`feature-${index}`}
 									>
 										<span className="cs_iconbox_icon cs_center cs_purple_bg cs_white_color cs_radius_100">
-											<Image src={item.icon} alt="Image" width={40} height={40} />
+											<img src={item.icon} alt="Image" />
 										</span>
 										<div className="cs_iconbox_info">
 											<h3 className="cs_fs_29 cs_normal">{item.title}</h3>

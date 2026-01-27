@@ -5,7 +5,6 @@ import parser from "html-react-parser";
 import { useState, FormEvent } from "react";
 import { toast } from "react-toastify";
 import useEmailValidation from "../../utils/hooks/useEmailValidation";
-import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -49,7 +48,7 @@ const CtaStyle8 = ({ data }: CtaStyle8Props) => {
 					<div className="cs_hero_content cs_center_column text-center">
 						{subTitle && (
 							<p className="cs_mb_25">
-								{iconUrl && <Image src={iconUrl} alt="Giftbox image" width={40} height={40} className="me-2" />}
+								{iconUrl && <img src={iconUrl} alt="Giftbox image" className="me-2" />}
 								{parser(subTitle)}
 							</p>
 						)}

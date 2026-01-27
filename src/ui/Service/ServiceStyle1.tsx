@@ -1,6 +1,5 @@
 import { FC } from "react";
 import parser from "html-react-parser";
-import Image from "next/image";
 
 interface ServiceItem {
 	icon: string;
@@ -46,7 +45,7 @@ const ServiceStyle1: FC<ServiceStyle1Props> = ({ data }) => {
 								<span
 									className={`cs_iconbox_icon cs_center cs_radius_100 ${item.iconBg} cs_mb_25`}
 								>
-									<Image src={item.icon} alt="Image" width={40} height={40} />
+									<img src={item.icon} alt="Image" />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_fs_21 fw-normal cs_mb_13">{item.title}</h3>
@@ -57,10 +56,10 @@ const ServiceStyle1: FC<ServiceStyle1Props> = ({ data }) => {
 					))}
 				</div>
 				<div className="cs_vector_shape_1 position-absolute">
-					<Image src="/img/vector_1.svg" alt="Vector shape" width={200} height={200} />
+					<img src="/img/vector_1.svg" alt="Vector shape" />
 				</div>
 				<div className="cs_vector_shape_2 position-absolute">
-					<Image src="/img/vector_1.svg" alt="Vector shape" width={200} height={200} />
+					<img src="/img/vector_1.svg" alt="Vector shape" />
 				</div>
 			</div>
 			<div className="cs_height_130 cs_height_lg_80" />

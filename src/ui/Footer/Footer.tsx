@@ -1,6 +1,5 @@
 import { Icon } from "@iconify/react";
 import Link from "next/link";
-import Image from "next/image";
 
 interface LinkItem {
   title: string;
@@ -88,7 +87,7 @@ const Footer: React.FC<FooterProps> = ({
                   data-aos="fade-up"
                   data-aos-duration="800"
                 >
-                  <Image src={logo} alt="Company Logo" width={40} height={40} />
+                  <img src={logo} alt="Company Logo" />
                 </div>
                 <p className="mb-0">{description}</p>
               </div>

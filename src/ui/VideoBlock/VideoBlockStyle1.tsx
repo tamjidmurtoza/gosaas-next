@@ -1,6 +1,5 @@
 "use client";
 import { Icon } from "@iconify/react/dist/iconify.js";
-import Image from "next/image";
 import { useState } from "react";
 import VideoModal from "../VideoModal";
 
@@ -46,12 +45,9 @@ export default function VideoBlockStyle1({ data }: VideoBlockStyle1Props) {
                   <Icon icon="fa6-solid:play" />
                 </span>
                 <div className="cs_feature_shape_3 position-absolute">
-                  <Image
+                  <img
                     src="/img/hero_shape_1.svg"
-                    alt="Shape image"
-                    width={200}
-                    height={200}
-                  />
+                    alt="Shape image" />
                 </div>
               </span>
             </div>

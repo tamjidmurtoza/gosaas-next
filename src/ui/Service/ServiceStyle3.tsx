@@ -1,5 +1,4 @@
 import { FC } from "react";
-import Image from "next/image";
 
 interface ServiceItem {
   icon: string;
@@ -31,7 +30,7 @@ const ServiceStyle3: FC<ServiceStyle3Props> = ({ data }) => {
                 data-aos="fade-right"
                 data-aos-duration="800"
               >
-                <Image src={imgUrl} alt="Feature" width={800} height={600} />
+                <img src={imgUrl} alt="Feature" />
               </div>
             </div>
             <div className="col-lg-6">
@@ -64,12 +63,9 @@ const ServiceStyle3: FC<ServiceStyle3Props> = ({ data }) => {
                         <span
                           className={`cs_iconbox_icon cs_center cs_radius_100 ${item.iconBg} cs_mb_25`}
                         >
-                          <Image
+                          <img
                             src={item.icon}
-                            alt={item.title}
-                            width={40}
-                            height={40}
-                          />
+                            alt={item.title} />
                         </span>
                         <div className="cs_iconbox_info">
                           <h3 className="cs_fs_21 cs_normal cs_mb_13">

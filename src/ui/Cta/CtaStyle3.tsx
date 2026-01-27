@@ -4,7 +4,6 @@ import { Icon } from "@iconify/react";
 import parser from "html-react-parser";
 import { toast } from "react-toastify";
 import useEmailValidation from "../../utils/hooks/useEmailValidation";
-import Image from "next/image";
 
 interface Feature {
 	title: string;
@@ -43,7 +42,7 @@ const CtaStyle3: React.FC<CtaStyle3Props> = ({ data }) => {
 		<>
 			{subTitle && (
 				<p className="cs_mb_25">
-					<Image src={iconUrl} alt="Icon" width={40} height={40} className="me-2" />
+					<img src={iconUrl} alt="Icon" className="me-2" />
 					{parser(subTitle)}
 				</p>
 			)}

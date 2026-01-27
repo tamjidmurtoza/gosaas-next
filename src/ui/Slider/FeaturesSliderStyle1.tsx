@@ -8,7 +8,6 @@ import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Icon } from "@iconify/react/dist/iconify.js";
 import Link from "next/link";
-import Image from "next/image";
 
 interface FeatureItem {
 	icon: string;
@@ -74,7 +73,7 @@ const FeaturesSliderStyle1: FC<FeaturesSliderStyle1Props> = ({ features }) => {
 								<span
 									className={`cs_iconbox_icon cs_center cs_radius_15 ${item.icon_bg} cs_mb_28`}
 								>
-									<Image src={item.icon} alt="Feature icon" width={40} height={40} />
+									<img src={item.icon} alt="Feature icon" />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_iconbox_title cs_fs_29 cs_normal cs_white_color">

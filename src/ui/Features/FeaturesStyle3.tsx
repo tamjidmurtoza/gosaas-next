@@ -1,7 +1,6 @@
 import { Icon } from "@iconify/react/dist/iconify.js";
 import parser from "html-react-parser";
 import Link from "next/link";
-import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -36,9 +35,9 @@ const FeaturesStyle3 = ({ data, btnText, btnUrl }: FeaturesStyle3Props) => {
 								data-aos="fade-right"
 								data-aos-duration="800"
 							>
-								<Image src={imgUrl} alt="Feature image" width={600} height={400} className="cs_img_fit" />
+								<img src={imgUrl} alt="Feature image" className="cs_img_fit" />
 								<div className="cs_illustration cs_radius_10 position-absolute">
-									<Image src={imgUrl2} alt="Analytics chart image" width={800} height={600} className="cs_img_fit" />
+									<img src={imgUrl2} alt="Analytics chart image" className="cs_img_fit" />
 								</div>
 							</div>
 						</div>
@@ -112,10 +111,10 @@ const FeaturesStyle3 = ({ data, btnText, btnUrl }: FeaturesStyle3Props) => {
 							</div>
 						</div>
 						<div className="cs_vector_shape_3 position-absolute">
-							{badge1 && <Image src={badge1} alt="Decorative badge" width={80} height={80} />}
+							{badge1 && <img src={badge1} alt="Decorative badge" />}
 						</div>
 						<div className="cs_vector_shape_4 position-absolute">
-							{badge1 && <Image src={badge1} alt="Decorative badge" width={80} height={80} />}
+							{badge1 && <img src={badge1} alt="Decorative badge" />}
 						</div>
 					</div>
 				</div>

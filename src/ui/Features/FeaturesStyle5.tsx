@@ -1,7 +1,6 @@
 import { Icon } from "@iconify/react/dist/iconify.js";
 import parser from "html-react-parser";
 import Link from "next/link";
-import Image from "next/image";
 
 interface FeatureItem {
 	animation: string;
@@ -54,7 +53,7 @@ const FeaturesStyle5 = ({ data }: FeaturesStyle5Props) => {
 								className={`cs_iconbox cs_style_1 text-center wow ${item.animation}`}
 							>
 								<span className="cs_iconbox_icon cs_center cs_radius_100 cs_accent_bg cs_heading_color cs_mb_22">
-									<Image src={item.icon} alt="Image" width={40} height={40} className="cs_img_fit" />
+									<img src={item.icon} alt="Image" className="cs_img_fit" />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_iconbox_title cs_fs_29 cs_normal cs_mb_12">

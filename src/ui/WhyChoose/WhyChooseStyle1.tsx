@@ -1,5 +1,4 @@
 import parser from "html-react-parser";
-import Image from "next/image";
 
 interface Service {
 	icon: string;
@@ -31,10 +30,10 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 								data-aos="fade-right"
 								data-aos-duration="800"
 							>
-								<Image src={imgUrl} alt="Feature image" width={600} height={400} />
+								<img src={imgUrl} alt="Feature image" />
 								<div className="cs_blob_1 position-absolute" />
 								<div className="cs_feature_shape_3 position-absolute">
-									<Image src="/img/hero_shape_1.svg" alt="Shape image" width={200} height={200} />
+									<img src="/img/hero_shape_1.svg" alt="Shape image" />
 								</div>
 								<div className="cs_text_check_wrap position-absolute">
 									<div className="cs_iconbox cs_style_3 cs_purple_bg cs_radius_15">
@@ -64,7 +63,7 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 										</h3>
 									</div>
 									<span className="cs_arrow">
-										<Image src="/img/icons/arrow-right.svg" alt="Arrow" width={40} height={40} />
+										<img src="/img/icons/arrow-right.svg" alt="Arrow" />
 									</span>
 								</div>
 								<div className="cs_aiassistant_wrap position-absolute">
@@ -95,7 +94,7 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 										</h3>
 									</div>
 									<span className="cs_arrow cs_rotate_180">
-										<Image src="/img/icons/arrow-right.svg" alt="Arrow" width={40} height={40} />
+										<img src="/img/icons/arrow-right.svg" alt="Arrow" />
 									</span>
 								</div>
 							</div>
@@ -122,7 +121,7 @@ const WhyChooseStyle1 = ({ data }: WhyChooseStyle1Props) => {
 										>
 											<span className="cs_iconbox_icon cs_center cs_radius_100">
 												{item.icon && (
-													<Image src={item.icon} alt="Image" width={40} height={40} />
+													<img src={item.icon} alt="Image" />
 												)}
 											</span>
 											<div className="cs_iconbox_info">

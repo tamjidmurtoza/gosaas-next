@@ -1,6 +1,5 @@
 import parser from "html-react-parser";
 import { FC } from "react";
-import Image from "next/image";
 
 interface Tool {
 	id: number;
@@ -52,7 +51,7 @@ const IntegrationStyle3: FC<IntegrationStyle3Props> = ({ data }) => {
 						<div className="col-lg-4 col-md-6 aos fadeInDown" key={index}>
 							<div className="cs_iconbox cs_style_2 cs_type_3 cs_center_column cs_white_bg cs_radius_15 text-center">
 								<span className="cs_iconbox_icon cs_center cs_mb_38">
-									<Image src={item.icon} alt="Image" width={40} height={40} />
+									<img src={item.icon} alt="Image" />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_fs_29 cs_medium cs_mb_13">{item.name}</h3>
@@ -64,10 +63,10 @@ const IntegrationStyle3: FC<IntegrationStyle3Props> = ({ data }) => {
 				</div>
 
 				<div className="cs_vector_shape_1 position-absolute">
-					<Image src="/img/vector_1.svg" alt="Vector shape" width={200} height={200} />
+					<img src="/img/vector_1.svg" alt="Vector shape" />
 				</div>
 				<div className="cs_vector_shape_2 position-absolute">
-					<Image src="/img/vector_1.svg" alt="Vector shape" width={200} height={200} />
+					<img src="/img/vector_1.svg" alt="Vector shape" />
 				</div>
 			</div>
 			<div className="cs_height_130 cs_height_lg_80" />

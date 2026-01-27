@@ -6,7 +6,6 @@ import "swiper/css/pagination";
 import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import Link from "next/link";
-import Image from "next/image";
 
 interface BlogItem {
 	blogSlug: string;
@@ -73,7 +72,7 @@ const BlogSliderStyle1: FC<BlogSliderStyle1Props> = ({ blogs }) => {
 								className="cs_post_thumbnail cs_radius_15"
 								aria-label="Post read link"
 							>
-								<Image src={blog.imgUrl} alt="Image" width={800} height={600} />
+								<img src={blog.imgUrl} alt="Image" />
 							</Link>
 							<div className="cs_post_content">
 								<div className="cs_post_meta cs_fs_16">{blog.date}</div>

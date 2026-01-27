@@ -1,6 +1,5 @@
 'use client';
 import { FC, useMemo } from "react";
-import Image from "next/image";
 import parser from "html-react-parser";
 import Link from "next/link";
 
@@ -66,7 +65,7 @@ const ServiceStyle2: FC<ServiceStyle2Props> = ({ data }) => {
 								<span
 									className={`cs_iconbox_icon cs_center cs_radius_100 ${item.iconBg} cs_mb_25`}
 								>
-									<Image src={item.icon} alt="Image" width={40} height={40} />
+									<img src={item.icon} alt="Image" />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_fs_21 fw-normal cs_mb_13">{item.title}</h3>
@@ -89,23 +88,20 @@ const ServiceStyle2: FC<ServiceStyle2Props> = ({ data }) => {
 							<span>{btnText}</span>
 						</Link>
 						<p className="mb-0">
-							<Image
+							<img
 								src="/img/cup.png"
 								alt="Giftbox"
-								className="me-2"
-								width={30}
-								height={30}
-							/>
+								className="me-2" />
 							{parser(iconText)}
 						</p>
 					</div>
 				)}
 
 				<div className="cs_vector_shape_1 position-absolute" aria-hidden="true">
-					<Image src="/img/vector_1.svg" alt="" width={200} height={200} />
+					<img src="/img/vector_1.svg" alt="" />
 				</div>
 				<div className="cs_vector_shape_2 position-absolute" aria-hidden="true">
-					<Image src="/img/vector_1.svg" alt="" width={200} height={200} />
+					<img src="/img/vector_1.svg" alt="" />
 				</div>
 			</div>
 			<div className="cs_height_130 cs_height_lg_80" />

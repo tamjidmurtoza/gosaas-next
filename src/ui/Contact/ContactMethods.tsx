@@ -1,6 +1,5 @@
 import React from "react";
 import PageHeadingStyle1 from "../PageHeading/PageHeadingStyle1";
-import Image from "next/image";
 
 interface ContactLink {
 	href: string;
@@ -44,7 +43,7 @@ const ContactMethods: React.FC<ContactMethodsProps> = ({ data }) => {
 						>
 							<div className="cs_iconbox cs_style_7 cs_gray_bg_1 cs_radius_10">
 								<span className="cs_iconbox_icon cs_mb_23">
-									<Image src={item.icon} alt="Image" width={40} height={40} />
+									<img src={item.icon} alt="Image" />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_fs_29 cs_normal cs_mb_15">{item.title}</h3>

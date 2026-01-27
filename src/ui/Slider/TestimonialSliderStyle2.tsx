@@ -8,7 +8,6 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { useEffect, useRef, useState } from "react";
 import type { Swiper as SwiperType } from "swiper";
 import { Rating } from "react-simple-star-rating";
-import Image from "next/image";
 
 // Props interface (kept exactly as your current shape/keys)
 interface Testimonial {
@@ -94,7 +93,7 @@ const TestimonialSliderStyle2: React.FC<TestimonialSliderStyle2Props> = ({
 							<div className="cs_testimonial cs_style_2 cs_gray_bg_9 cs_radius_15 position-relative">
 								<div className="cs_avatar cs_style_1 cs_mb_37">
 									<span className="cs_avatar_icon cs_center cs_radius_100">
-										<Image src={item.avaterImgUrl} alt="Image" width={100} height={100} />
+										<img src={item.avaterImgUrl} alt="Image" />
 									</span>
 									<div className="cs_avatar_info">
 										<h3 className="cs_fs_21 fw-normal">{item.avaterName}</h3>
@@ -112,7 +111,7 @@ const TestimonialSliderStyle2: React.FC<TestimonialSliderStyle2Props> = ({
 								/>
 
 								<span className="cs_quote_icon position-absolute">
-									<Image src="/img/icons/quote-right.svg" alt="Quote icon" width={40} height={40} />
+									<img src="/img/icons/quote-right.svg" alt="Quote icon" />
 								</span>
 							</div>
 						</div>

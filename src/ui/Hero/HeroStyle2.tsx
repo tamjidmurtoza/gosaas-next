@@ -1,6 +1,5 @@
 import React from "react";
 import CtaStyle3 from "../Cta/CtaStyle3";
-import Image from "next/image";
 
 interface FeatureItem {
 	title: string;
@@ -31,7 +30,7 @@ const HeroStyle2: React.FC<HeroStyle2Props> = ({ data }) => {
 						data-aos="fade-down"
 						data-aos-duration="800"
 					>
-						<Image src={imgUrl} alt="Hero image" width={600} height={400} />
+						<img src={imgUrl} alt="Hero image" />
 					</div>
 				</div>
 			</div>

@@ -4,7 +4,6 @@ import { Icon } from "@iconify/react";
 import parser from "html-react-parser";
 import { toast } from "react-toastify";
 import useEmailValidation from "../../utils/hooks/useEmailValidation";
-import Image from "next/image";
 
 interface CardStyle5Props {
 	data: {
@@ -64,7 +63,7 @@ const CardStyle5: React.FC<CardStyle5Props> = ({ data }) => {
 								data-aos="fade-right"
 								data-aos-duration="800"
 							>
-								<Image src={imgUrl} alt="Feature" width={600} height={400} className="w-100" />
+								<img src={imgUrl} alt="Feature" className="w-100" />
 
 								{/* Badges (conditionally rendered) */}
 								{badgeImages?.fastMessaging && (
@@ -72,7 +71,7 @@ const CardStyle5: React.FC<CardStyle5Props> = ({ data }) => {
 										className="cs_fast_managing_badge position-absolute"
 										aria-hidden="true"
 									>
-										<Image src={badgeImages.fastMessaging} alt="" width={80} height={80} />
+										<img src={badgeImages.fastMessaging} alt="" />
 									</div>
 								)}
 
@@ -81,7 +80,7 @@ const CardStyle5: React.FC<CardStyle5Props> = ({ data }) => {
 										className="cs_task_info_badge position-absolute"
 										aria-hidden="true"
 									>
-										<Image src={badgeImages.taskInfo} alt="" width={80} height={80} />
+										<img src={badgeImages.taskInfo} alt="" />
 									</div>
 								)}
 
@@ -90,7 +89,7 @@ const CardStyle5: React.FC<CardStyle5Props> = ({ data }) => {
 										className="cs_rating_badge position-absolute"
 										aria-hidden="true"
 									>
-										<Image src={badgeImages.rating} alt="" width={80} height={80} />
+										<img src={badgeImages.rating} alt="" />
 									</div>
 								)}
 							</div>

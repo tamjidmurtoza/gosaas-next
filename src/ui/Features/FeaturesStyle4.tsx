@@ -1,5 +1,4 @@
 import parser from "html-react-parser";
-import Image from "next/image";
 
 interface FeatureItem {
 	id: number;
@@ -51,7 +50,7 @@ const FeaturesStyle4 = ({ data }: FeaturesStyle4Props) => {
 								<span
 									className={`cs_iconbox_icon cs_center ${item.iconBg} cs_radius_100 cs_mb_25`}
 								>
-									<Image src={item.icon} alt="Image" width={40} height={40} className="cs_img_fit" />
+									<img src={item.icon} alt="Image" className="cs_img_fit" />
 								</span>
 								<div className="cs_iconbox_info">
 									<h3 className="cs_fs_21 cs_white_color cs_normal cs_mb_13">

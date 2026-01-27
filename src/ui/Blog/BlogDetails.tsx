@@ -2,7 +2,6 @@ import { Icon } from "@iconify/react/dist/iconify.js";
 import { useParams } from "next/navigation";
 import CommentForm from "../Contact/CommentForm";
 import BlogSidebarStyle1 from "./BlogSidebarStyle1";
-import Image from "next/image";
 
 interface BlogData {
 	title: string;
@@ -111,7 +110,7 @@ const BlogDetails = () => {
 							{blogData?.title ||
 								"Enhancing User Experience with Custom Web Designs"}
 						</h1>
-						<Image src={blogData?.imgUrl || "/img/post-banner.jpg"} alt="Post banner" width={800} height={600} />
+						<img src={blogData?.imgUrl || "/img/post-banner.jpg"} alt="Post banner" />
 							<p>
 								A Elit scelerisque mauris pellentesque pulvinar pellentesque
 								habitant morbi tristique. Tortor posuere ac ut consequat semper
@@ -182,7 +181,7 @@ const BlogDetails = () => {
 									flawless experience on desktops, tablets, and smartphones.
 								</p>
 							</article>
-							<Image src="/img/post-banner-2.jpg" alt="Post banner" width={800} height={600} />
+							<img src="/img/post-banner-2.jpg" alt="Post banner" />
 							<p>
 								Stand out from competitors with a visually distinctive design.
 								Custom web design allows for creative freedom to make your site

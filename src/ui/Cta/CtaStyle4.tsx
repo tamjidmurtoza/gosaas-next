@@ -2,7 +2,6 @@ import { Icon } from "@iconify/react/dist/iconify.js";
 import parser from "html-react-parser";
 import Link from "next/link";
 import { FC } from "react";
-import Image from "next/image";
 
 interface CtaStyle4Props {
 	data: {
@@ -47,10 +46,10 @@ const CtaStyle4: FC<CtaStyle4Props> = ({ data }) => {
 					<div className="cs_ellipse_3 position-absolute" />
 					<div className="cs_ellipse_4 position-absolute" />
 					<div className="cs_vector_1 position-absolute">
-						<Image src="/img/vector_2.svg" alt="Vector shape" width={200} height={200} />
+						<img src="/img/vector_2.svg" alt="Vector shape" />
 					</div>
 					<div className="cs_vector_2 position-absolute">
-						<Image src="/img/vector_3.svg" alt="Vector shape" width={200} height={200} />
+						<img src="/img/vector_3.svg" alt="Vector shape" />
 					</div>
 				</div>
 			</div>

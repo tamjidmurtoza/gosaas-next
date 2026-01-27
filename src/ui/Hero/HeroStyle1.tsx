@@ -1,6 +1,5 @@
 'use client';
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import VideoModal from "../VideoModal";
 
@@ -48,15 +47,15 @@ const HeroStyle1: React.FC<HeroStyle1Props> = ({ data }) => {
 									data-aos="fade-right"
 									data-aos-duration="800"
 								>
-									<Image src={imgUrl} alt="Hero Image" width={800} height={600} />
+									<img src={imgUrl} alt="Hero Image" />
 									<div className="cs_hero_shape_vector position-absolute">
-										<Image src="/img/quarter-circle.svg" alt="Vector Shape" width={300} height={300} />
+										<img src="/img/quarter-circle.svg" alt="Vector Shape" />
 									</div>
 									<div className="cs_volume_report cs_white_bg cs_radius_15 position-absolute">
-										<Image src="/img/volume.jpg" alt="Volume report chart" width={200} height={150} />
+										<img src="/img/volume.jpg" alt="Volume report chart" />
 									</div>
 									<div className="cs_sells_report cs_white cs_radius_20 position-absolute">
-										<Image src="/img/sells-report.jpg" alt="Sells report chart" width={200} height={150} />
+										<img src="/img/sells-report.jpg" alt="Sells report chart" />
 									</div>
 								</div>
 							</div>
@@ -70,8 +69,8 @@ const HeroStyle1: React.FC<HeroStyle1Props> = ({ data }) => {
 										{title}
 										<span className="position-relative">
 											CRM
-											<Image src="/img/vector.svg" alt="Vector line" width={200} height={200} className="cs_line_1 position-absolute" />
-											<Image src="/img/vector-2.svg" alt="Vector line" width={200} height={200} className="cs_line_2 position-absolute" />
+											<img src="/img/vector.svg" alt="Vector line" className="cs_line_1 position-absolute" />
+											<img src="/img/vector-2.svg" alt="Vector line" className="cs_line_2 position-absolute" />
 										</span>
 									</h1>
 									<p className="cs_hero_subtitle">{subTitle}</p>

@@ -1,7 +1,6 @@
 import React from "react";
 import parser from "html-react-parser";
 import FunFactBlackItem from "./FunFactBlackItem";
-import Image from "next/image";
 
 // ===== Type Definitions =====
 interface FunfactItem {
@@ -69,10 +68,10 @@ const FunfactStyle2: React.FC<FunfactStyle2Props> = ({
 			{shapeIcon && (
 				<div className="cs_shape_container">
 					<div className="cs_counter_shape_3 position-absolute start-0 bottom-0">
-						<Image src="/img/stroke.svg" alt="Decorative shape" width={200} height={200} />
+						<img src="/img/stroke.svg" alt="Decorative shape" />
 					</div>
 					<div className="cs_counter_shape_4 position-absolute">
-						<Image src="/img/celebration.svg" alt="Celebration decoration" width={200} height={200} />
+						<img src="/img/celebration.svg" alt="Celebration decoration" />
 					</div>
 				</div>
 			)}

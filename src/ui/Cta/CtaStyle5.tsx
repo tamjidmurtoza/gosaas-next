@@ -4,7 +4,6 @@ import parser from "html-react-parser";
 import { useState, FormEvent, ChangeEvent } from "react";
 import { toast } from "react-toastify";
 import useEmailValidation from "../../utils/hooks/useEmailValidation";
-import Image from "next/image";
 
 interface CtaStyle5Props {
 	data: {
@@ -52,9 +51,9 @@ const CtaStyle5 = ({ data }: CtaStyle5Props) => {
 						data-aos="fade-up"
 						data-aos-duration="800"
 					>
-						<Image src={image} alt="CTA thumbnail" width={800} height={600} />
+						<img src={image} alt="CTA thumbnail" />
 						<span className="cs_quote_text_img position-absolute">
-							<Image src={quoteImage} alt="Quote text" width={800} height={600} />
+							<img src={quoteImage} alt="Quote text" />
 						</span>
 					</div>
 					<div className="cs_cta_text position-relative z-3">

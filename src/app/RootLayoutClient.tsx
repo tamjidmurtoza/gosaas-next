@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { ToastContainer } from 'react-toastify';
 import BackToTop from '@/utils/BackToTop';
-import Preloader from '@/utils/Preloader';
+
 import { useAosInit } from '@/utils/hooks/useAosInit';
 import { useScrollToTopOnLoad } from '@/utils/hooks/useScrollToTopOnLoad';
 import type { ReactNode } from 'react';
@@ -13,11 +13,10 @@ interface RootLayoutClientProps {
 }
 
 export function RootLayoutClient({ children }: RootLayoutClientProps) {
-  const [isLoading, setIsLoading] = useState(true);
   const [isMounted, setIsMounted] = useState(false);
   
   useScrollToTopOnLoad();
-  useAosInit(setIsLoading);
+  useAosInit();
 
   // Set mounted flag on client only
   useEffect(() => {
@@ -31,7 +30,6 @@ export function RootLayoutClient({ children }: RootLayoutClientProps) {
 
   return (
     <>
-      {isLoading && <Preloader />}
       {children}
       <ToastContainer
         position="top-right"

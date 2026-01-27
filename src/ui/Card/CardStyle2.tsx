@@ -1,7 +1,6 @@
 import React from "react";
 import { Icon } from "@iconify/react/dist/iconify.js";
 import Link from "next/link";
-import Image from "next/image";
 
 interface CardStyle2Props {
 	data: {
@@ -50,14 +49,14 @@ const CardStyle2: React.FC<CardStyle2Props> = ({ data }) => {
 								data-aos="fade-right"
 								data-aos-duration="800"
 							>
-								<Image src={imgUrl} alt="Feature image" width={600} height={400} className="cs_main_image" />
+								<img src={imgUrl} alt="Feature image" className="cs_main_image" />
 								<div className="cs_feature_shape_2 position-absolute">
-									<Image src="/img/hero_shape_1.svg" alt="Decorative shape" width={200} height={200} />
+									<img src="/img/hero_shape_1.svg" alt="Decorative shape" />
 								</div>
 								<div className="cs_message_bubble_wrapper position-absolute">
 									{defaultBubbles.map((bubble, index) => (
 										<div key={`bubble-${index}`} className={bubble.className}>
-											<Image src={bubble.image} alt="Image" width={800} height={600} />
+											<img src={bubble.image} alt="Image" />
 										</div>
 									))}
 								</div>

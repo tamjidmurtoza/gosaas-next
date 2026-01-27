@@ -1,5 +1,4 @@
 import CtaStyle3 from "../Cta/CtaStyle3";
-import Image from "next/image";
 
 interface HeroStyle7Props {
 	data: {
@@ -37,7 +36,7 @@ const HeroStyle7: React.FC<HeroStyle7Props> = ({ data }) => {
 						data-aos="fade-down"
 						data-aos-duration="800"
 					>
-						<Image src={imgUrl} alt="Hero image" width={600} height={400} />
+						<img src={imgUrl} alt="Hero image" />
 
 						{/* Animated Text 1 */}
 						<div className="cs_text_check_wrap position-absolute">
@@ -67,7 +66,7 @@ const HeroStyle7: React.FC<HeroStyle7Props> = ({ data }) => {
 								<h3 className="cs_fs_18 cs_white_color mb-0">{animText1}</h3>
 							</div>
 							<span className="cs_arrow">
-								<Image src="/img/icons/arrow-right.svg" alt="Arrow" width={40} height={40} />
+								<img src="/img/icons/arrow-right.svg" alt="Arrow" />
 							</span>
 						</div>
 
@@ -103,7 +102,7 @@ const HeroStyle7: React.FC<HeroStyle7Props> = ({ data }) => {
 								<h3 className="cs_fs_18 cs_white_color mb-0">{animText2}</h3>
 							</div>
 							<span className="cs_arrow cs_rotate_180">
-								<Image src="/img/icons/arrow-right.svg" alt="Arrow" width={40} height={40} />
+								<img src="/img/icons/arrow-right.svg" alt="Arrow" />
 							</span>
 						</div>
 					</div>

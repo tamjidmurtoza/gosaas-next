@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 
 interface Brand {
   id: number;
@@ -32,13 +31,10 @@ const BrandStyle1: React.FC<BrandStyle1Props> = ({ data }) => {
     >
       {brands?.map((item) => {
         const img = (
-          <Image
+          <img
             src={item.imgUrl}
             alt={item.altText || item.name || "Brand logo"}
-            title={item.name || undefined}
-            width={40}
-            height={40}
-          />
+            title={item.name || undefined} />
         );
 
         return (

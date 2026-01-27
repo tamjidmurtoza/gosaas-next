@@ -1,5 +1,4 @@
 import { FC } from "react";
-import Image from "next/image";
 
 interface Tools {
 	id: number;
@@ -50,14 +49,14 @@ const IntegrationStyle1: FC<IntegrationStyle1Props> = ({ data }) => {
 								key={index}
 							>
 								<span className="cs_payment_icon cs_center">
-									<Image src={tool.icon} alt="Image" width={40} height={40} />
+									<img src={tool.icon} alt="Image" />
 								</span>
 								<h3 className="cs_fs_21 fw-semibold mb-0">{tool.name}</h3>
 							</div>
 						))}
 					</div>
 					<div className="cs_circular_shape position-absolute">
-						<Image src="/img/animated-object.svg" alt="Circular image" width={200} height={200} />
+						<img src="/img/animated-object.svg" alt="Circular image" />
 					</div>
 				</div>
 			</div>

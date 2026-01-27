@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import parser from "html-react-parser";
 
 interface IntegrationItem {
@@ -29,13 +28,10 @@ const renderIconBox = (items: IntegrationItem[] | undefined) =>
       key={`${item.name}-${index}`}
     >
       <span className="cs_iconbox_icon cs_center cs_mb_13">
-        <Image
+        <img
           src={item.icon}
           alt={`${item.name} icon`}
-          title={item.name}
-          width={40}
-          height={40}
-        />
+          title={item.name} />
       </span>
       <h3 className="cs_fs_21 cs_white_color mb-0">{item.name}</h3>
     </div>

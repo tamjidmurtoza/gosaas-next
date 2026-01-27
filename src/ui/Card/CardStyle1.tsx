@@ -1,7 +1,6 @@
 import React from "react";
 import { Icon } from "@iconify/react/dist/iconify.js";
 import Link from "next/link";
-import Image from "next/image";
 
 interface CardStyle1Props {
   data: {
@@ -30,30 +29,21 @@ const CardStyle1: React.FC<CardStyle1Props> = ({ data }) => {
                 data-aos="fade-right"
                 data-aos-duration="800"
               >
-                <Image
+                <img
                   src={imgUrl}
                   alt="Feature image"
-                  className="cs_main_img"
-                  width={600}
-                  height={400}
-                />
+                  className="cs_main_img" />
                 {imgUrl2 && (
                   <div className="cs_chat cs_radius_10 position-absolute">
-                    <Image
+                    <img
                       src={imgUrl2}
-                      alt="Chat image"
-                      width={100}
-                      height={100}
-                    />
+                      alt="Chat image" />
                   </div>
                 )}
                 <div className="cs_feature_shape position-absolute">
-                  <Image
+                  <img
                     src="/img/hero_shape_1.svg"
-                    alt="Decorative shape"
-                    width={200}
-                    height={200}
-                  />
+                    alt="Decorative shape" />
                 </div>
               </div>
             </div>
