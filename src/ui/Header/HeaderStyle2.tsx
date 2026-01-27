@@ -3,6 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useStickyHeader } from "../../utils/hooks/useStickyHeader";
 import NavList from "./NavList";
+import Image from "next/image";
 
 interface HeaderStyle2Props {
 	logo: string;
@@ -26,7 +27,7 @@ const HeaderStyle2: React.FC<HeaderStyle2Props> = ({ logo, logoUrl }) => {
 								href={logoUrl}
 								aria-label="Home page link"
 							>
-								<img src={logo} alt="Logo" />
+								<Image src={logo} alt="Logo" height={42} width={137} />
 							</Link>
 							<div className="cs_main_header_center">
 								<div className="cs_nav">

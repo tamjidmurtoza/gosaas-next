@@ -1,4 +1,5 @@
 import { Icon } from "@iconify/react";
+import Image from "next/image";
 import Link from "next/link";
 
 interface AppStoreLink {
@@ -58,7 +59,7 @@ const FooterStyle4: React.FC<FooterStyle4Props> = ({ data, styleVariant }) => {
                   data-aos="fade-up"
                   data-aos-duration="800"
                 >
-                  <img src={logo} alt="Logo" />
+                  <Image src={logo} alt="Logo" height={42} width={137} />
                 </div>
                 <p className="mb-0">{description}</p>
               </div>

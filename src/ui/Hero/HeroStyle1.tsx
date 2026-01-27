@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import VideoModal from "../VideoModal";
+import Image from "next/image";
 
 interface HeroStyle1Props {
 	data: {
@@ -47,15 +48,15 @@ const HeroStyle1: React.FC<HeroStyle1Props> = ({ data }) => {
 									data-aos="fade-right"
 									data-aos-duration="800"
 								>
-									<img src={imgUrl} alt="Hero Image" />
+									<Image src={imgUrl} alt="Hero Image" height={804} width={870} />
 									<div className="cs_hero_shape_vector position-absolute">
-										<img src="/img/quarter-circle.svg" alt="Vector Shape" />
+										<Image src="/img/quarter-circle.svg" alt="Vector Shape" height={94} width={93} />
 									</div>
 									<div className="cs_volume_report cs_white_bg cs_radius_15 position-absolute">
-										<img src="/img/volume.jpg" alt="Volume report chart" />
+										<Image src="/img/volume.jpg" alt="Volume report chart" height={193} width={205} />
 									</div>
 									<div className="cs_sells_report cs_white cs_radius_20 position-absolute">
-										<img src="/img/sells-report.jpg" alt="Sells report chart" />
+										<Image src="/img/sells-report.jpg" alt="Sells report chart" height={211} width={362} />
 									</div>
 								</div>
 							</div>
@@ -69,11 +70,13 @@ const HeroStyle1: React.FC<HeroStyle1Props> = ({ data }) => {
 										{title}
 										<span className="position-relative">
 											CRM
-											<img src="/img/vector.svg" alt="Vector line" className="cs_line_1 position-absolute" />
-											<img src="/img/vector-2.svg" alt="Vector line" className="cs_line_2 position-absolute" />
+											<Image src="/img/vector.svg" alt="Vector line" height={22} width={140} className="cs_line_1 position-absolute" />
+											<Image src="/img/vector-2.svg" alt="Vector line" height={7} width={69} className="cs_line_2 position-absolute" />
 										</span>
 									</h1>
-									<p className="cs_hero_subtitle">{subTitle}</p>
+									<p className="cs_hero_subtitle  aos fadeInDown"
+										data-aos="fade"
+										data-aos-duration="1000">{subTitle}</p>
 									<div className="cs_btn_group position-relative">
 										<span
 											onClick={handelClick}
