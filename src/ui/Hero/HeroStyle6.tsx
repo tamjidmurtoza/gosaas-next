@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import VideoModal from "../VideoModal";
+import Image from "next/image";
 
 interface HeroStyle6Props {
 	data: {
@@ -54,7 +55,7 @@ const HeroStyle6: React.FC<HeroStyle6Props> = ({ data }) => {
 							{/* Thumbnail */}
 							<div className="col-xl-5 order-xl-2">
 								<div className="cs_hero_thumbnail">
-									<img src={imgUrl} alt="Hero" />
+									<Image src={imgUrl} alt="Hero" height={526} width={907} />
 									<div className="cs_height_40 cs_height_lg_40" />
 									<div className="cs_horizontal_slider_wrapper cs_type_1">
 										<div className="cs_slider_in">

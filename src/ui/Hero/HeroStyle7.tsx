@@ -1,3 +1,4 @@
+import Image from "next/image";
 import CtaStyle3 from "../Cta/CtaStyle3";
 
 interface HeroStyle7Props {
@@ -36,7 +37,7 @@ const HeroStyle7: React.FC<HeroStyle7Props> = ({ data }) => {
 						data-aos="fade-down"
 						data-aos-duration="800"
 					>
-						<img src={imgUrl} alt="Hero image" />
+						<Image src={imgUrl} alt="Hero image" height={588} width={982} />
 
 						{/* Animated Text 1 */}
 						<div className="cs_text_check_wrap position-absolute">

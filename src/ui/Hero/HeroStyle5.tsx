@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 interface StoreButton {
@@ -68,7 +69,7 @@ const HeroStyle5: React.FC<HeroStyle5Props> = ({ data }) => {
 										data-aos-duration="800"
 									>
 										<span className="cs_btn_icon">
-											{playStore.icon && <img src={playStore.icon} alt="" />}
+											{playStore.icon && <Image src={playStore.icon} alt="Icon" height={37} width={33} />}
 										</span>
 										<div className="cs_btn_text_erapper">
 											<p className="cs_fs_14 cs_semibold cs_mb_3">
@@ -84,7 +85,7 @@ const HeroStyle5: React.FC<HeroStyle5Props> = ({ data }) => {
 						</div>
 						<div className="col-xl-6">
 							<div className="cs_hero_thumbnail">
-								<img src={imgUrl} alt="Hero Image" />
+								<Image src={imgUrl} alt="Hero Image" height={847} width={948} />
 							</div>
 						</div>
 					</div>

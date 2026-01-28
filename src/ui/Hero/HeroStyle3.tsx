@@ -1,9 +1,10 @@
 'use client';
 import { Icon } from "@iconify/react/dist/iconify.js";
 import parser from "html-react-parser";
-import { useState, FormEvent, ChangeEvent } from "react";
+import { useState, FormEvent } from "react";
 import { toast } from "react-toastify";
 import useEmailValidation from "../../utils/hooks/useEmailValidation";
+import Image from "next/image";
 
 interface HeroStyle3Props {
 	data: {
@@ -84,17 +85,17 @@ const HeroStyle3: React.FC<HeroStyle3Props> = ({ data }) => {
 					data-aos="fade-down"
 					data-aos-duration="800"
 				>
-					<img src={imgUrl} alt="Hero image" />
+					<Image src={imgUrl} alt="Hero image" height={693} width={1290} />
 				</div>
 				<div className="cs_blob_1 cs_radius_100 position-absolute" />
 				<div className="cs_blob_2 cs_radius_100 position-absolute" />
 				<div className="cs_blob_3 cs_radius_100 position-absolute" />
 				<div className="cs_blob_4 cs_radius_100 position-absolute" />
 				<div className="cs_hero_shape_1 position-absolute">
-					<img src="/img/hero_shape_3.svg" alt="Circular shape" />
+					<Image src="/img/hero_shape_3.svg" alt="Circular shape" height={106} width={106} />
 				</div>
 				<div className="cs_hero_shape_2 position-absolute">
-					<img src="/img/hero_shape_4.svg" alt="Triangle shape" />
+					<Image src="/img/hero_shape_4.svg" alt="Triangle shape" height={67} width={70} />
 				</div>
 			</div>
 		</section>
